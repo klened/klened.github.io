@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T04:08:40.089589Z",
+  "updated": "2026-12-06T03:44:21.325122Z",
   "source": "공공데이터포털 (LH 분양임대공고문 조회) 자동 갱신",
   "lookbackDays": 60,
   "count": 74,
@@ -575,16 +575,6 @@
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=2015122300021165&ccrCnntSysDsCd=03&uppAisTpCd=06&aisTpCd=09&mi=1026"
     },
     {
-      "title": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
-      "category": "분양주택",
-      "subtype": "분양주택",
-      "region": "경기도",
-      "posted": "2026.12.04",
-      "deadline": "2026.12.18",
-      "status": "공고중",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
-    },
-    {
       "title": "의정부법조타운 S1블록 공공분양주택 입주자모집공고",
       "category": "분양주택",
       "subtype": "분양주택",
@@ -593,6 +583,16 @@
       "deadline": "2026.12.18",
       "status": "공고중",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061222&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
+    },
+    {
+      "title": "의정부법조타운 S3블록 공공분양주택 입주자모집공고",
+      "category": "분양주택",
+      "subtype": "분양주택",
+      "region": "경기도",
+      "posted": "2026.12.04",
+      "deadline": "2026.12.18",
+      "status": "공고중",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=0000061221&ccrCnntSysDsCd=02&uppAisTpCd=05&aisTpCd=05&mi=1027"
     },
     {
       "title": "청주지북A5 LH희망상가 입점자 모집 재공고(공공지원형)",
