@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:56:23.318599Z",
+  "updated": "2026-12-20T01:44:12.524789Z",
   "source": "공공데이터포털 (LH 분양임대공고문 조회) 자동 갱신",
   "lookbackDays": 60,
   "count": 69,
@@ -625,16 +625,6 @@
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008262&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062"
     },
     {
-      "title": "[정정공고][대상토지 변경] 충북지역본부 알선장려금 시행 안내[중개알선대상토지포함]",
-      "category": "토지",
-      "subtype": "토지",
-      "region": "충청북도",
-      "posted": "2026.12.15",
-      "deadline": "2027.06.30",
-      "status": "상담요청",
-      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008261&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062"
-    },
-    {
       "title": "구미거의2 단독주택용지, 근린생활시설용지, 주차장용지 수의계약 공급공고",
       "category": "토지",
       "subtype": "토지",
@@ -643,6 +633,16 @@
       "deadline": "2027.01.28",
       "status": "상담요청",
       "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008246&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062"
+    },
+    {
+      "title": "[정정공고][대상토지 변경] 충북지역본부 알선장려금 시행 안내[중개알선대상토지포함]",
+      "category": "토지",
+      "subtype": "토지",
+      "region": "충청북도",
+      "posted": "2026.12.15",
+      "deadline": "2027.06.30",
+      "status": "상담요청",
+      "url": "https://apply.lh.or.kr/lhapply/apply/wt/wrtanc/selectWrtancInfo.do?panId=BN-0008261&ccrCnntSysDsCd=01&uppAisTpCd=01&aisTpCd=01&mi=1062"
     },
     {
       "title": "[알선장려금 시행] 성남금토 주차장, 점포겸용 단독주택 선착순 수의계약 공고[중개알선대상토지포함]",
